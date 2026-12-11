@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wikilayer": {
+      "type": "http",
+      "url": "https://wikilayer.org/mcp"
+    }
+  }
+}

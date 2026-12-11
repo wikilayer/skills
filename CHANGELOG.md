@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.37.3
+
+### Changed
+
+- The Claude Code plugin now declares the Wikilayer MCP server at `https://wikilayer.org/mcp` itself, so installing the plugin connects it. Nothing in the skills changed.
+
 ## 0.37.2
 
 ### Changed

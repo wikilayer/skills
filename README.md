@@ -11,7 +11,7 @@ The two advisory skills split by what a finding costs. Nothing lint reports can 
 
 `lint` and `review` read the audited wiki's rules page and apply the checklist it keeps for them in a block titled with the skill's name, `wikilayer:lint` or `wikilayer:review`, on top of their own checks.
 
-Connect the Wikilayer MCP server at `https://wikilayer.org/mcp` before using the skills.
+The skills work through the Wikilayer MCP server at `https://wikilayer.org/mcp`. The Claude Code plugin declares it, so installing the plugin connects it; in Codex, add it yourself as shown below.
 
 ## Claude Code
 
