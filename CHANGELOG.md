@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.37.4
+
+### Changed
+
+- The skills name the Wikilayer manual pages they mirror by `wikilayer://` addresses. They still read wikis only through the MCP server, so nothing in how they run changed.
+
 ## 0.37.3
 
 ### Changed
