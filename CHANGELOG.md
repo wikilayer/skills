@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.38.0
+
+### Changed
+
+- `lint`, `review` and `translations` read a page that the Wikilayer server hands over in parts to its last part, following the call each part ends with, and start the page again if it changed while they read. Wikilayer servers from the release after 1.3.1 split a page too big for one MCP response; with an earlier version of these skills an agent would read only a big page's first part. `lint` and `review` write down what each part showed before reading the next, and `translations` compares a page with its translation block by block, since the two split in different places.
+
 ## 0.37.4
 
 ### Changed
